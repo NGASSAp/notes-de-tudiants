@@ -48,3 +48,16 @@ plt.suptitle(" ")
 plt.xlabel("matiere")
 plt.ylabel("note")
 plt.show()
+
+# création d'une nouvelle colonne matiere-genre
+
+df["matiere_genre"] = df["matiere"] + " - " + df["genre"]
+
+# boxplot par matiere-genre
+
+df.boxplot(column="note", by="matiere_genre")
+plt.title("comparaison des notes par matiere")
+plt.suptitle(" ")
+plt.xlabel("matiere")
+plt.ylabel("note")
+plt.show()
