@@ -1,0 +1,10 @@
+id,nom,genre,matiere,note
+1,Durand,F,Maths,14
+2,Martin,M,Maths,11
+3,Dupont,F,Maths,16
+4,Bernard,M,Physique,10
+5,Leroy,F,Physique,13
+6,Moreau,M,Physique,9
+7,Petit,F,Informatique,18
+8,Roux,M,Informatique,15
+9,Fabre,F,Informatique,17

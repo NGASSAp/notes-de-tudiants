@@ -1,0 +1,9 @@
+TITRE: ANALYSE DES NOTES D'ETUDIANTS
+
+Objectif: analyser les performances par matière et par genre à l'aide de Python
+
+Outils: pandas, matplotlib
+
+Analyse: un seul étudiant se retrouve entre 11 et 13, on en a 2 pour chaque autre intervalle
+	 les filles ont de meilleurs notes que les garçons
+	 les étudiants travaillent bien en informatique et en maths mais en physique ils sont moyens, voir faibles
